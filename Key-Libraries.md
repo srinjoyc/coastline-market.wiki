@@ -10,5 +10,8 @@
 * rc-time-picker - http://react-component.github.io/time-picker/
 
 # Back-End
-Meteor 1.4.1 - https://www.meteor.com/
-MongoDB
+Meteor - https://www.meteor.com/
+### Versions
+Meteor 1.4.0.1
+-----> Using node: v4.4.7
+----->    and npm: 3.10.5
