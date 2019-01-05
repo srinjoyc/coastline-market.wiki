@@ -8,3 +8,7 @@
 * React-Places-Autocomplete - https://github.com/hibiken/react-places-autocomplete
 * lodash - https://lodash.com/
 * rc-time-picker - http://react-component.github.io/time-picker/
+
+# Back-End
+Meteor 1.4.1 - https://www.meteor.com/
+MongoDB
