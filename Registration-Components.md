@@ -36,7 +36,19 @@ Delivery From & Delivery To Time
 Special Instructions (optional)
 
 ## UserPaymentInfo
+* Requested Terms 
+* Accounting Email -> email regex validation from above.
+* CC OR EFT Payment method will switch the required fields.
+* If CC then collect: 
+* CC Number, -> Used a common regex for worldwide credit cards
+* CC Name, -> Not null
+* CC Expiry (month + year), -> Must be greater than the current date.
+* CC CVC -> min + max 3 numbers.
 
 ## UserInvites
+* Three Emails (optional) -> each is validated against email regex from above.
+
+
 ## UserComplete
+* (Email to href="sales@coastlinemarket.com") if they click the contact sales button.
 
